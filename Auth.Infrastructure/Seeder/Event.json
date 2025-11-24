@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Tech Conference 2025",
+    "summary": "Annual technology conference featuring the latest innovations in AI and machine learning",
+    "eventDate": "2025-11-16T09:00:00Z",
+    "location": "San Francisco Convention Center",
+    "capacity": 1000
+  },
+  {
+    "title": "Startup Pitch Competition",
+    "summary": "Early-stage startups pitch their ideas to investors for funding opportunities",
+    "eventDate": "2025-11-17T14:00:00Z",
+    "location": "New York Tech Hub",
+    "capacity": 200
+  },
+  {
+    "title": "Digital Marketing Workshop",
+    "summary": "Hands-on workshop covering SEO, social media marketing, and content strategy",
+    "eventDate": "2025-11-18T10:30:00Z",
+    "location": "Chicago Business Center",
+    "capacity": 150
+  },
+  {
+    "title": "Blockchain Summit",
+    "summary": "Exploring the future of blockchain technology and cryptocurrency applications",
+    "eventDate": "2025-11-19T13:00:00Z",
+    "location": "Miami Beach Convention Center",
+    "capacity": 800
+  },
+  {
+    "title": "Data Science Bootcamp",
+    "summary": "Intensive 2-day bootcamp for data analysis and machine learning techniques",
+    "eventDate": "2025-11-20T09:00:00Z",
+    "location": "Boston University",
+    "capacity": 75
+  },
+  {
+    "title": "UX/UI Design Conference",
+    "summary": "Latest trends and best practices in user experience and interface design",
+    "eventDate": "2025-11-21T11:00:00Z",
+    "location": "Seattle Design Museum",
+    "capacity": 300
+  },
+  {
+    "title": "Cloud Computing Expo",
+    "summary": "Enterprise cloud solutions and infrastructure modernization strategies",
+    "eventDate": "2025-11-22T10:00:00Z",
+    "location": "Las Vegas Convention Center",
+    "capacity": 1200
+  },
+  {
+    "title": "Cybersecurity Symposium",
+    "summary": "Addressing current threats and defense strategies in cybersecurity",
+    "eventDate": "2025-11-16T08:30:00Z",
+    "location": "Washington DC Conference Hall",
+    "capacity": 400
+  },
+  {
+    "title": "Mobile App Development Meetup",
+    "summary": "Networking and knowledge sharing for mobile developers",
+    "eventDate": "2025-11-17T18:00:00Z",
+    "location": "Austin Tech Space",
+    "capacity": 100
+  },
+  {
+    "title": "AI Ethics Forum",
+    "summary": "Discussion on ethical considerations in artificial intelligence development",
+    "eventDate": "2025-11-18T14:00:00Z",
+    "location": "Stanford University",
+    "capacity": 250
+  },
+  {
+    "title": "DevOps Conference",
+    "summary": "Continuous integration, deployment, and infrastructure automation",
+    "eventDate": "2025-11-19T09:30:00Z",
+    "location": "Denver Convention Center",
+    "capacity": 600
+  },
+  {
+    "title": "Game Development Expo",
+    "summary": "Showcasing indie games and development tools for game creators",
+    "eventDate": "2025-11-20T10:00:00Z",
+    "location": "Los Angeles Gaming Arena",
+    "capacity": 500
+  },
+  {
+    "title": "IoT Innovation Summit",
+    "summary": "Internet of Things applications and smart device technologies",
+    "eventDate": "2025-11-21T13:00:00Z",
+    "location": "Atlanta Tech Park",
+    "capacity": 350
+  },
+  {
+    "title": "Women in Tech Leadership",
+    "summary": "Empowering women in technology leadership roles",
+    "eventDate": "2025-11-22T16:00:00Z",
+    "location": "San Diego Conference Center",
+    "capacity": 180
+  },
+  {
+    "title": "FinTech Revolution",
+    "summary": "Financial technology innovations and digital banking solutions",
+    "eventDate": "2025-11-16T11:00:00Z",
+    "location": "New York Financial District",
+    "capacity": 450
+  },
+  {
+    "title": "VR/AR Experience Day",
+    "summary": "Hands-on demonstrations of virtual and augmented reality technologies",
+    "eventDate": "2025-11-17T12:00:00Z",
+    "location": "San Jose Innovation Lab",
+    "capacity": 120
+  },
+  {
+    "title": "Agile Methodology Workshop",
+    "summary": "Implementing agile practices in software development teams",
+    "eventDate": "2025-11-18T09:00:00Z",
+    "location": "Portland Business School",
+    "capacity": 80
+  },
+  {
+    "title": "Open Source Contributors Summit",
+    "summary": "Gathering of open source project maintainers and contributors",
+    "eventDate": "2025-11-19T10:00:00Z",
+    "location": "Berlin Tech Campus",
+    "capacity": 300
+  },
+  {
+    "title": "Quantum Computing Forum",
+    "summary": "Exploring the potential of quantum computing in various industries",
+    "eventDate": "2025-11-20T14:30:00Z",
+    "location": "MIT Research Center",
+    "capacity": 150
+  },
+  {
+    "title": "Tech Career Fair",
+    "summary": "Connect with top tech companies and explore career opportunities",
+    "eventDate": "2025-11-21T10:00:00Z",
+    "location": "Seattle Convention Center",
+    "capacity": 2000
+  }
+]
